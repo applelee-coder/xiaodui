@@ -1,0 +1,31 @@
+# Compiled and generated files
+Build/
+.build/
+DerivedData/
+node_modules/
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+*.xcuserstate
+xcuserdata/
+.DS_Store
+._*
+
+# Local profiles, runtime data and private keys
+.env
+.env.*
+.codex/
+*.pem
+*.p12
+*.key
+*.mobileprovision
+*.log
+*.jsonl
+!src/接入演示.jsonl
+studio.json
+projects.json
+teams.json
+auth.json
+models_cache.json
+config.toml
