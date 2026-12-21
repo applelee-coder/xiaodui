@@ -1,0 +1,40 @@
+
+@keyframes land{from{opacity:0;transform:translateY(6px);filter:blur(2px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes enter{from{opacity:0;transform:translateY(10px);filter:blur(4px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes bob{0%,100%{transform:translateY(2.6px)}50%{transform:translateY(-2.6px)}}
+@keyframes shadow{0%,100%{opacity:.38;transform:scaleX(1)}50%{opacity:.25;transform:scaleX(.87)}}
+@keyframes blink{0%,45%,48%,100%{transform:scaleY(1)}46.5%{transform:scaleY(.09)}}
+@keyframes muse{0%,58%,100%{transform:translate(0)}64%,76%{transform:translate(3px,-2px)}}
+@keyframes write{0%,6%,49%,100%{transform:none}13%,26%,39%{transform:rotate(-9deg) translate(-1px,2px)}20%,33%,46%{transform:rotate(5deg) translate(1px,-1px)}}
+@keyframes inspect{0%,20%,96%,100%{transform:none}40%,62%{transform:translate(-14px,-4px) rotate(-8deg)}74%{transform:translate(-10px,4px)}}
+@keyframes wave{0%,100%{transform:scaleY(.36)}50%{transform:scaleY(1)}}
+@keyframes ripple{0%{transform:scale(1);opacity:.55}70%,100%{transform:scale(2.6);opacity:0}}
+@keyframes fillin{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes typing{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes clickin{0%{opacity:.2;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ body:not(.still) header{animation:land .8s var(--e) both}
+ body:not(.still) .top{animation:land .8s var(--e) .06s both}
+ body:not(.still) .role{animation:enter 1.05s var(--e) both;animation-delay:var(--delay)}
+ .unit:first-child{--delay:.12s;--off:-1.4s}.unit:nth-child(2){--delay:.20s;--off:-.3s}.unit:nth-child(3){--delay:.28s;--off:-1.6s}.unit:nth-child(4){--delay:.36s;--off:-2.2s}
+ body:not(.still) .rtitle,body:not(.still) .selector,body:not(.still) #identity,body:not(.still) #timeline,body:not(.still) #command{animation:enter .8s var(--e) both}
+ body:not(.still) .rtitle{animation-delay:.12s}body:not(.still) .selector{animation-delay:.2s}body:not(.still) #identity{animation-delay:.28s}body:not(.still) #timeline{animation-delay:.36s}body:not(.still) #command{animation-delay:.44s}
+ .portrait .blink,.portrait .look,.portrait .prop{transform-box:fill-box;transform-origin:center}
+ .portrait .blink{animation:blink 5.2s var(--io) var(--off) infinite}
+ .busy .portrait .look{animation:muse 4.8s var(--io) var(--off) infinite}
+ .busy .portrait .mascot{animation:bob 2.8s cubic-bezier(.37,0,.63,1) var(--off) infinite}
+ .busy .portrait:before{animation:shadow 2.8s cubic-bezier(.37,0,.63,1) var(--off) infinite}
+ .busy[data-r="1"] .prop{transform-origin:54% 84%;animation:write 3.9s var(--e) infinite}
+ .busy[data-r="2"] .prop{animation:inspect 4.8s var(--io) -1.6s infinite}
+ .busy[data-r="3"] .prop{animation:bob 2.8s var(--io) infinite}
+ .waves s{animation:wave 1s var(--io) infinite}.waves s:nth-child(2){animation-delay:-.3s}.waves s:nth-child(3){animation-delay:-.6s}
+ aside:not(.idle) .live::after{animation:ripple 2.1s var(--e) infinite}
+ .caret:after{animation:typing 1s steps(1) infinite}
+ body:not(.realtime) .bar b,#steps i b{animation:fillin .7s var(--io) both}
+ dialog[open],.just-switched .profile,.just-switched .entry.first{animation:clickin .5s var(--e) both}
+}
+body.still *,body.still *:after,body.still *:before{animation:none!important;transition:none!important}
+body.paused .portrait *,body.paused .portrait:before,body.paused .live:after{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(min-width:1000px){.scene{max-width:1230px;width:100%;margin:auto}}
+

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; font-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<meta name="robots" content="noindex,nofollow"><link rel="icon" type="image/png" href="__TEAM_ICON__"><title>小对 · AI 协作看板</title>
+<style>/*STYLE*/
+/*BOARDSTYLE*/</style></head>
+<body>
+<div id="studio">
+<header id="topbar"></header>
+<div id="boardbody"></div>
+</div>
+<div id="archive" hidden><button style="margin:12px 0 0 26px" data-b="leave">← 返回项目看板</button><a href="#workspace" class="hiddenlink">跳到协作现场</a>
+<header><b class="brand"><img class="app-badge" width="42" height="42" src="__TEAM_ICON__" alt="" draggable="false"><span class="wordmark">小对</span></b>
+<nav><button data-nav="map" class="current" data-icon="nodes">协作现场</button><button data-nav="draft" data-icon="file">稿件</button><button data-nav="meters" data-icon="mix">模型与用量</button><button data-nav="history" data-icon="clock">记录</button></nav>
+<div class="headActions"><button id="connect" data-icon="plug">接入实况</button><button title="切换明暗主题" id="theme" class="icon" aria-label="切换明暗主题" data-icon="moon"></button></div></header>
+<main>
+<div id="workspace" tabindex="-1">
+  <section class="top"><div class="name"><div class="source" id="source">演示项目</div><h1 id="project">AI 眼镜购买指南</h1></div>
+    <div id="controls"></div></section>
+  <div id="mind">
+    <section class="scene">
+        <svg id="flow" viewBox="0 0 1000 640" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div id="roles"></div>
+        <button id="back" aria-label="退回主笔修改">退回修改</button>
+    </section>
+    <section class="foot"><div id="steps"></div><div class="smalltools"><button data-icon="motion" id="motion" class="icon" title="减少动效" aria-label="减少动效"></button><button data-icon="undo" id="undo" class="icon" title="撤销操作" aria-label="撤销操作"></button><button data-icon="again" class="icon" id="reset" title="重置演示" aria-label="重置演示"></button></div></section>
+  </div>
+  <aside>
+    <div class="rtitle"><div class="strong"><i class="live"></i>执行实况</div><button id="all" data-icon="list">全部动态</button></div>
+    <div class="selector" id="selector"></div>
+    <div id="identity"></div>
+    <div id="timeline"></div>
+    <div id="command"></div>
+  </aside>
+</div>
+<div id="other" hidden></div>
+</main></div><dialog id="sheet"></dialog>
+<dialog id="dialog"></dialog><div id="msg" role="status"></div>
+<input type="file" hidden id="file" accept=".jsonl,.txt,.log,.ndjson,.json,.sse">
+<script>
+/*ART*/
+/*DATA*/
+/*LIVE*/
+/*APP*/
+/*ICONS*/
+/*ENGINE*/
+/*BOARD*/
+</script></body></html>

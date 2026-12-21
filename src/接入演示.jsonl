@@ -1,0 +1,5 @@
+{"type":"start","model":"样例主笔","label":"检查演示章节"}
+{"type":"tool","name":"核对镜片清单"}
+{"type":"delta","text":"这是一段事件文件中的示例文字。"}
+{"type":"quota","usedPercent":42,"scope":"样例预算"}
+{"type":"done","usage":{"input_tokens":533,"output_tokens":92}}
